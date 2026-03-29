@@ -1,0 +1,11 @@
+{
+  "context": {
+    "fileName": ["AGENTS.md", "CONTEXT.md", "GEMINI.md"]
+  },
+  "mcpServers": {
+    "stock-quotes": {
+      "command": "npx",
+      "args": ["-y", "stockquotes-mcp", "--transport", "stdio"]
+    }
+  }
+}
